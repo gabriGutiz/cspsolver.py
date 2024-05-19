@@ -36,3 +36,23 @@ def process_file(
 
     return result
 
+
+def has_duplicates(lst: list, key_func):
+    """
+    Returns True if there are duplicates in the list based on the provided key function.
+
+    Parameters:
+    lst (list): The list to check for duplicates.
+    key_func (function): A lambda function to extract the key for comparison.
+
+    Returns:
+    bool: True if duplicates exist, False otherwise.
+    """
+    seen = set()
+    for item in lst:
+        key = key_func(item)
+        if key in seen:
+            return True
+        seen.add(key)
+    return False
+

@@ -1,7 +1,7 @@
 import os
 
-from CspSolver.exceptions import *
-from CspSolver.models import Course, Teacher, Time, Classroom
+from cspsolver.exceptions import *
+from cspsolver.models import Course, Teacher, Time, Classroom
 from ._utils import process_file
 
 
