@@ -1,0 +1,5 @@
+id,name,week_days
+001, João Silva, Monday; Wednesday; Friday
+002, Maria Oliveira, Tuesday; Thursday
+003, Carlos Andrade, Monday; Tuesday; Wednesday; Thursday; Friday
+004, Teste Andrade, Monday; Tuesday; Wednesday; Thursday; Friday

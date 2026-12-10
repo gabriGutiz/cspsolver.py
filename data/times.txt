@@ -1,0 +1,5 @@
+id,week_day,s_time,e_time
+001, Monday, 19:10, 20:50
+002, Monday, 21:10, 23:50
+003, Tuesday, 19:10, 20:50
+003, Wednesday, 19:10, 20:50

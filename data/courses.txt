@@ -1,0 +1,5 @@
+id,name,work_load
+001, Linear Algebra, 2
+002, Calculus I, 3
+003, Data Structure 1, 2
+004, Data Structure 2, 2
