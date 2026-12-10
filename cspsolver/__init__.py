@@ -1,4 +1,2 @@
-
-from .Problem import Problem
 from .CspSolver import CspSolver
-
+from .Problem import Problem

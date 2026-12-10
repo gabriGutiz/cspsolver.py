@@ -15,19 +15,19 @@ def process_file(
     cols_len: int,
     func: Callable,
     header_row: bool = True,
-    delimiter: str = ','
-    ) -> list:
+    delimiter: str = ",",
+) -> list:
 
     result = []
 
-    with open(path, 'r') as file:
+    with open(path, "r") as file:
         line = file.readline()
         if header_row:
             line = file.readline()
 
         while line:
             cols = split_line(line, delimiter, cols_len)
-            
+
             if not cols:
                 continue
 
@@ -55,4 +55,3 @@ def has_duplicates(lst: list, key_func):
             return True
         seen.add(key)
     return False
-

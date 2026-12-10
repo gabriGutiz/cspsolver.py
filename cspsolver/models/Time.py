@@ -1,4 +1,3 @@
-
 class Time:
     id: str
     week_day: str
@@ -11,18 +10,15 @@ class Time:
         self.start_time = start_time
         self.end_time = end_time
 
-
     def __eq__(self, other):
-        is_same_class = isinstance(other, self.__class__)
-        if not is_same_class:
+        if not isinstance(other, self.__class__):
             return False
         return self.id == other.id
 
-
     def __hash__(self):
-        return hash(f'{self.id}-{self.week_day}-{self.start_time}-{self.end_time}')
-
+        return hash(f"{self.id}-{self.week_day}-{self.start_time}-{self.end_time}")
 
     def __str__(self):
-        return f'Time: {self.id} | {self.week_day} > {self.start_time} - {self.end_time}'
-
+        return (
+            f"Time: {self.id} | {self.week_day} > {self.start_time} - {self.end_time}"
+        )

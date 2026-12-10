@@ -1,4 +1,3 @@
-
 class Teacher:
     id: str
     name: str
@@ -9,24 +8,15 @@ class Teacher:
         self.name = name
         self.week_days = self._week_days_from_string(week_days)
 
-
     def __eq__(self, other):
-        is_same_class = isinstance(other, self.__class__)
-        if not is_same_class:
+        if not isinstance(other, self.__class__):
             return False
         return self.id == other.id
 
-
     @staticmethod
-    def _week_days_from_string(col: str, delimiter: str = ';') -> list[str]:
+    def _week_days_from_string(col: str, delimiter: str = ";") -> list[str]:
         wds = col.split(delimiter)
-
-        if not wds:
-            return []
-
         return [wd.strip() for wd in wds]
 
-
     def __str__(self):
-        return f'Teacher: {self.id} | {self.name} - {self.week_days}'
-
+        return f"Teacher: {self.id} | {self.name} - {self.week_days}"

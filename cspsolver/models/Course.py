@@ -1,4 +1,3 @@
-
 class Course:
     id: str
     name: str
@@ -9,14 +8,10 @@ class Course:
         self.name = name
         self.workload = int(workload)
 
-
     def __eq__(self, other):
-        is_same_class = isinstance(other, self.__class__)
-        if not is_same_class:
+        if not isinstance(other, self.__class__):
             return False
         return self.id == other.id
 
-
     def __str__(self):
-        return f'Course: {self.id} | {self.name} - {self.workload}'
-
+        return f"Course: {self.id} | {self.name} - {self.workload}"

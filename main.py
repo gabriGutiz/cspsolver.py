@@ -1,5 +1,4 @@
-
-from cspsolver import Problem, CspSolver
+from cspsolver import CspSolver, Problem
 
 
 def main():
@@ -10,6 +9,5 @@ def main():
     solver.solve()
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     main()
-
